@@ -1,43 +1,91 @@
-# NLP-Based Analysis of Linguistic Features and Perceived Emotional Support in Educational Dialogue
-NLP-based analysis of response types and perceived emotional support in educational dialogue.
+# Perceived Emotional Support in Educational Dialogue
 
-## Overview
+**An Independent NLP Research Project | Liwen Sun | 2026**
 
-This repository contains an analysis pipeline for examining how linguistic features in teacher responses relate to perceived emotional support in educational dialogue.
+## Research Overview
 
-The project includes data preprocessing for annotation and a main analysis notebook covering scoring, response type annotation, statistical testing, regression analysis, and linguistic feature analysis.
+This project investigates the relationship between teacher response strategies, linguistic features, and perceived emotional support in educational dialogue.
+
+Drawing on natural language processing, quantitative analysis, and human annotation, the study explores how different forms of teacher responses are associated with perceived emotional support in teacher–student interactions.
+
+## Research Objectives
+
+- Investigate the relationship between teacher response types and perceived emotional support.
+- Identify linguistic and interactional features associated with perceived emotional support.
+- Develop an annotation framework for analysing affective and interactional dimensions of educational dialogue.
+
+## Research Methodology
+
+1. Dataset selection and preprocessing
+2. Annotation framework development
+3. Pilot annotation and collaborative annotation
+4. Perceived emotional support scoring
+5. Teacher response type annotation
+6. Linguistic feature extraction
+7. Descriptive statistics, t-tests, and regression analysis
+8. Analysis and interpretation of high-support responses
+
+The research involved a dataset of over 500 dialogue samples.
+
+## Working Paper
+
+[Response Types and Perceived Emotional Support in Educational Dialogue: A Feature-Based NLP Analysis](paper/working-paper.pdf)
+
+**Status:** Working paper. Not yet published or peer-reviewed.
 
 ## Repository Structure
 
-- Data_Preprocessing_for_Annotation.ipynb  
-  Prepares and cleans the dataset for annotation and downstream analysis.
+| Directory | Description |
+|---|---|
+| `paper/` | Research manuscript |
+| `annotation/` | Annotation guidelines and research protocols |
+| `notebooks/` | Data preprocessing and statistical analysis |
+| `data/` | Data availability and access information |
+| `results/` | Figures and research outputs |
+| `docs/` | Research documentation, limitations, and revisions |
 
-- Analysis_Pipeline.ipynb  
-  Main analysis notebook, including:
-  - project objective and data availability
-  - perceived emotional support scoring
-  - teacher response type annotation
-  - descriptive analysis
-  - t-tests and regression analysis
-  - linguistic feature analysis of high-support responses
-
-## Tools
+## Technical Environment
 
 - Python
 - NumPy
 - Pandas
 - Matplotlib
 - SciPy
+- Jupyter Notebook
 
 ## Data Availability
 
-The dataset used in this project is not publicly available due to restrictions imposed by the data provider.
+The source data were obtained from the BEA 2023 Shared Task on Generating AI Teacher Responses in Educational Dialogues.
 
-Researchers interested in accessing the data should contact the original provider:  
-https://sig-edu.org/sharedtask/2023
+Due to licensing restrictions, the original dialogue dataset is not redistributed in this repository.
 
-Due to these restrictions, the dataset cannot be redistributed. However, I am happy to provide guidance and share data processing scripts to support reproduction of the analysis.
+Researchers interested in accessing the dataset should refer to the [official shared task repository](https://github.com/anaistack/bea-2023-shared-task).
 
-## Notes
+See [Data Availability](data/README.md) for additional information.
 
-This repository presents an early-stage research workflow focused on language use and perceived emotional support in educational settings.
+## Research Status and Future Work
+
+- Further evaluation of the annotation framework
+- Investigation of annotation reliability
+- Refinement of linguistic and interactional features
+- Further validation of the statistical findings
+- Exploration of contextual and conversational dynamics in perceived emotional support
+
+## Peer Review and Research Status
+
+This independent research project was submitted to ECTEL 2026 and received feedback from three peer reviewers.
+
+The feedback identified opportunities to strengthen the theoretical grounding of the annotation framework, annotation reliability, computational methodology, and practical implications.
+
+The repository documents the original exploratory research workflow alongside a reflection on its methodological limitations and potential future developments.
+
+For further details, see [Peer Review Summary and Future Directions](docs/peer-review-and-future-directions.md).
+
+
+**Status:** Unpublished working paper.
+
+## Author
+
+**Liwen Sun**
+
+Research interests: natural language processing, human behaviour analysis, multimodal interaction, cognitive science, and human–AI interaction.

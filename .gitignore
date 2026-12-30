@@ -1,0 +1,18 @@
+# Restricted research data
+data/raw/
+data/private/
+data/annotated/
+*.csv
+*.xlsx
+*.jsonl
+
+# System files
+.DS_Store
+
+# Python and Jupyter
+__pycache__/
+.ipynb_checkpoints/
+
+# Environment
+.env
+.venv/
