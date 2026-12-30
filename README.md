@@ -31,7 +31,7 @@ The research involved a dataset of over 500 dialogue samples.
 
 [Response Types and Perceived Emotional Support in Educational Dialogue: A Feature-Based NLP Analysis](paper/working-paper.pdf)
 
-**Status:** Working paper. Not yet published or peer-reviewed.
+**Status:** Unpublished working paper. Submitted to ECTEL 2026 and received feedback from three peer reviewers.
 
 ## Repository Structure
 
